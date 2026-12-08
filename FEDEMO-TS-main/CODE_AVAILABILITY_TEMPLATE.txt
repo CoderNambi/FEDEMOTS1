@@ -1,0 +1,2 @@
+Code Availability
+The complete FEDEMO-TS implementation, including the standalone Python experiments, SPSI-triggered selective federated Q-learning modules, EEFO-guided action selection, non-IID/workload-drift experiments, EdgeCloudSim v5 Java-Python adapter, configuration files, analysis scripts, and reproducibility logs, is archived at: [INSERT ZENODO DOI/URL AFTER UPLOAD].
